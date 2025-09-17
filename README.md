@@ -17,11 +17,7 @@
 
 - **Detail**: Perbarui nama pengantin, tanggal dan waktu pernikahan, serta alamat lokasi acara.
 - **Tautan**:
-    - 📅 **Kalender**: Tambahkan URL acara di Google Calendar. Buat acara, tambahkan judul dan deskripsi, lalu simpan. Klik "Bagikan" untuk mendapatkan tautan yang dapat dibagikan.
-
-  ![Membuat Acara](src/assets/images/readme1.png)
-  ![Membagikan Acara](src/assets/images/readme2.png)
-  ![Salin Tautan](src/assets/images/readme3.png)
+   
 
     - 📍 **Peta**: Masukkan URL lokasi acara dari Google Maps.
 - 🖼️ **Galeri**: Anda bisa menambahkan lebih dari 5 gambar, pastikan ukurannya dioptimalkan untuk web.
